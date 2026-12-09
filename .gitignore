@@ -1,0 +1,6 @@
+**/[Dd]ebug/
+**/[Rr]elease/
+**/.vs/
+**/*.ipch
+**/*.user
+**/build*/
