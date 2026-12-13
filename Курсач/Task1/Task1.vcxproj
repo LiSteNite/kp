@@ -114,6 +114,8 @@
     <QtUic Include="Task1.ui" />
     <QtMoc Include="Task1.h" />
     <ClCompile Include="Client.cpp" />
+    <ClCompile Include="NetworkPars.cpp" />
+    <QtMoc Include="NetworkPars.h" />
     <ClCompile Include="Server.cpp" />
     <ClCompile Include="Task1.cpp" />
     <ClCompile Include="main.cpp" />

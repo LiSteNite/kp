@@ -14,6 +14,10 @@ void Task1::on_pushButton_clicked() {
     servThread->start();
     connect(this, &Task1::startServ, serv, &Server::startServer);
     emit startServ();
+
+    networkParser = new NetworkPars();
+    netThread = new QThread(this);
+    networkParser->moveToThread(netThread);
     qDebug() << "PUSSSSSSSSSSSSSSSSSSH";
 }
 

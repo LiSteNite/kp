@@ -8,6 +8,7 @@
 #include <pcap.h>
 #include <QDebug>
 #include "Server.h"
+#include "NetworkPars.h"
 
 
 
@@ -27,6 +28,8 @@ private:
     Ui::Task1Class ui;
     Server *serv;
     QThread* servThread;
+    QThread* netThread;
+    NetworkPars* networkParser;
 
 signals:
     void startServ();

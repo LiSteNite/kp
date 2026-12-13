@@ -10,7 +10,9 @@ private:
     pcap_t* captureHandle = nullptr;
 
 public:
+    NetworkPars() {
 
+    }
     
 
 
@@ -77,7 +79,7 @@ public slots:
             names.append({ QString::fromLocal8Bit(d->name), QString::fromLocal8Bit(d->description) });
         }
         pcap_freealldevs(alldevs); //освобождение списка
-        emit names;
+        emit sendNames(names);
     }
 
 signals:
